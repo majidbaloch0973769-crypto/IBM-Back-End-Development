@@ -1,0 +1,291 @@
+1.Software Testing (Short Notes - All Important Information)
+Software Testing: Process of checking whether software meets requirements and is free of errors (bugs).
+Purpose: Ensure software works correctly, reliably, securely, and efficiently.
+Test Case: A document used to test software. It contains:
+Steps
+Inputs
+Test data
+Expected outputs
+Test cases are written after requirements are finalized.
+Functional Testing
+Checks whether software functions work correctly.
+Based on functional requirements.
+Usually uses Black Box Testing (tests without seeing source code).
+Focuses only on input and output.
+Can be manual or automated.
+Verifies usability, accessibility, and correct error messages.
+Non-Functional Testing
+Tests software quality attributes.
+Checks:
+Performance
+Security
+Scalability
+Availability
+Answers questions like:
+Can it handle many users?
+Is it secure?
+Does it work on different operating systems?
+Can it recover from disasters?
+Are manuals and documentation correct?
+Regression Testing
+Also called Maintenance Testing.
+Ensures new changes or bug fixes do not break existing features.
+Performed after:
+Bug fixes
+Requirement changes
+Test cases are selected from:
+Frequently used features
+Frequently failing features
+Recently changed features
+Complex and edge cases
+Testing Levels
+Unit Testing
+Tests a small piece of code (usually a function).
+Done by the developer during development.
+Finds coding errors before integration.
+Integration Testing
+Tests interaction between two or more modules.
+Performed after unit testing.
+Finds communication errors between modules, databases, or hardware.
+Detects problems caused by different programming logic or poor exception handling.
+System Testing
+Tests the complete integrated software.
+Ensures software meets all specified requirements.
+Includes both functional and non-functional testing.
+Performed in a staging environment (similar to production).
+Acceptance Testing (UAT)
+Final testing by customers or stakeholders.
+Confirms software meets user needs and business requirements.
+Usually done before or during final release.
+Key Points
+Three testing categories:
+Functional Testing
+Non-Functional Testing
+Regression Testing
+Four testing levels:
+Unit Testing
+Integration Testing
+System Testing
+Acceptance Testing (UAT)
+Easy Example
+
+Suppose you build a Banking App:
+
+Unit Testing: Test login function only.
+Integration Testing: Check if login works correctly with the database.
+System Testing: Test the complete banking app (login, transfer, balance, payments).
+Acceptance Testing: Bank staff/customers verify the app meets their business requirements.
+
+2.Software Documentation (Short Notes – All Important Information)
+Software Documentation
+Information that explains what the software is and how to use it.
+Used throughout all phases of the SDLC.
+Audience includes:
+End users
+Developers
+QA Engineers
+System Administrators
+Stakeholders
+Documentation Formats
+Written (documents, manuals)
+Video (tutorials)
+Graphical (diagrams, flowcharts)
+Documentation Categories
+Product Documentation
+Describes what the software does.
+Focuses on product functionality.
+Process Documentation
+Describes how to perform a task.
+Explains business processes and workflows.
+Types of Product Documentation
+1. Requirements Documentation
+Created during the Planning Phase.
+Used by developers, architects, and QA.
+Describes expected features and functions.
+Includes:
+SRS (Software Requirement Specification)
+SysRS (System Requirement Specification)
+UAS (User Acceptance Specification)
+2. Design Documentation
+Created by software architects and developers.
+Explains how the software will be built.
+Includes:
+Conceptual design
+Technical design
+3. Technical Documentation
+Helps developers understand the code.
+Includes:
+Code comments
+Working papers
+Design notes
+Engineering ideas
+4. Quality Assurance (QA) Documentation
+Used by the testing team.
+Includes:
+Test Plans
+Test Data
+Test Scenarios
+Test Cases
+Test Strategies
+Traceability Matrix (maps test cases to requirements)
+5. User Documentation
+Written for end users.
+Explains installation, usage, and troubleshooting.
+Includes:
+FAQs
+Installation Guides
+Help Guides
+Tutorials
+User Manuals
+Standard Operating Procedure (SOP)
+Detailed document explaining how to perform a specific task step by step.
+More detailed than process documentation.
+Organization-specific instructions.
+Formats:
+Flowchart
+Hierarchical Outline
+Step-by-Step Instructions
+
+Example: Steps for submitting and merging code into the company's main Git branch.
+
+Documentation Maintenance
+Documentation must always be updated when software changes.
+Mainly updated during the Maintenance Phase of the SDLC.
+Should be reviewed regularly for accuracy.
+Key Points
+Documentation formats:
+Written
+Video
+Graphical
+Two categories:
+Product Documentation
+Process Documentation
+Five types of product documentation:
+Requirements
+Design
+Technical
+QA
+User
+SOP = Detailed organization-specific instructions for completing a task.
+Easy Example
+
+Suppose you develop a Food Delivery App:
+
+Requirements Documentation: Users can order food and track delivery.
+Design Documentation: Shows app screens and database design.
+Technical Documentation: Explains the login and payment code.
+QA Documentation: Contains test cases for ordering food.
+User Documentation: User manual explaining how to order food.
+SOP: Step-by-step guide for developers on how to upload code to the company's Git repository.
+
+3.Roles in Software Engineering Projects (Short Notes – All Important Information)
+Software Engineering Roles
+Different companies may use different job titles.
+Not every project has all these roles.
+Roles may differ in Agile and Waterfall methodologies.
+1. Project Manager
+Ensures the project runs smoothly.
+Plans, schedules, and manages the budget.
+Allocates team members and resources.
+Executes the project plan.
+Maintains communication among team members.
+2. Scrum Master (Agile)
+Agile equivalent of Project Manager.
+Focuses on team success and collaboration.
+Removes obstacles for the team.
+Facilitates communication.
+Ensures Agile practices are followed.
+3. Stakeholders
+People for whom the software is built.
+Examples:
+Customers
+
+4.Insiders' Viewpoints: Job Roles in Software Engineering Teams (Short Notes – All Important Information)
+Main Idea
+Software engineering is a team effort.
+Developers work closely with many different roles.
+Good communication and collaboration are essential.
+Product Manager
+Decides what features should be built.
+Works with sales, marketing, and customers.
+Ensures the team stays on schedule.
+Prioritizes business needs.
+Helps remove blockers.
+In Agile, often performs Scrum Master duties.
+Leads stand-up meetings and manages tasks (e.g., Jira tickets).
+Project / Program Manager
+Creates project timelines.
+Tracks project progress.
+Keeps stakeholders updated.
+Helps solve project issues.
+Coordinates the entire project.
+Tech Lead / Senior Engineer
+Reviews developers' code.
+Guides junior developers.
+Makes technical decisions.
+Maintains overall software architecture.
+Ensures code quality.
+Software Developer
+Writes code based on business requirements.
+Converts business logic into computer logic.
+Implements architecture and UX designs.
+Fixes bugs reported by QA.
+Works closely with Product Manager, QA, UX, and Tech Lead.
+Software Architect
+Focuses on the overall system architecture.
+Sees the "big picture."
+Designs how different software components work together.
+UX Designer / UX Engineer
+Designs the application's interface.
+Creates UI mockups using tools like Figma.
+Ensures software is easy to use.
+Developers implement the provided designs.
+UX Researcher
+Collects feedback from real users.
+Conducts interviews and market research.
+Helps improve user experience.
+QA Engineer / Tester
+Tests software after developers finish coding.
+Creates test plans and testing documents.
+Finds bugs and reports them.
+Verifies bug fixes before approval.
+Product Owner
+Clarifies requirements.
+Explains customer needs.
+Helps prioritize features.
+Answers developers' questions.
+Site Reliability Engineer (SRE) / DevOps / System Administrator
+Deploys software.
+Maintains servers and infrastructure.
+Monitors applications.
+Handles automation.
+Ensures system reliability.
+Supports Continuous Integration (CI) and Continuous Deployment (CD).
+Team Collaboration
+Daily stand-up meetings.
+Brainstorming sessions.
+Group chats.
+Code reviews.
+Continuous feedback.
+Everyone works together instead of working separately.
+Common Workflow
+Product Manager defines features.
+UX Designer creates Figma design.
+Developer writes the code.
+Tech Lead reviews the code.
+QA Engineer tests the software.
+Developer fixes bugs.
+QA verifies fixes.
+DevOps/SRE deploys the application.
+Users provide feedback.
+Team improves the product.
+Key Points
+Software engineers never work alone.
+Communication is one of the most important skills.
+Every role has a different responsibility.
+Collaboration produces better software.
+Agile teams work together continuously instead of following a strict handoff process.
+Tools commonly mentioned:
+Jira → Task management.
+Figma → UI/UX design.
+CI/CD Pipelines → Automated build, testing, and deployment.

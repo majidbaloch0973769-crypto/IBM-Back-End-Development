@@ -1,0 +1,243 @@
+1.Interpreted and Compiled Programming Languages (Short Notes)
+1. Programming Languages
+
+Programming languages help humans communicate with computers. Computers understand only machine code (0s and 1s), so programming languages make coding easier.
+
+2. Interpreted Programming Languages
+
+Interpreted (or scripting) languages run through an interpreter that translates source code into machine code while the program is running.
+
+3. Features of Interpreted Languages
+
+Human-readable code. Requires an interpreter. Runs in a browser or operating system. Easy to learn. Portable across platforms with the correct interpreter.
+
+4. Examples of Interpreted Languages
+
+JavaScript, Python, Lua.
+
+5. Compiled Programming Languages
+
+Compiled languages use a compiler to convert source code into machine code before execution and create an executable file.
+
+6. Features of Compiled Languages
+
+Creates executable (.exe) files. Faster execution. Suitable for large and complex applications. Runs directly without an interpreter.
+
+7. Examples of Compiled Languages
+
+C, C++, C#, Java.
+
+8. Uses of Compiled Languages
+
+Operating systems (Windows, Linux, macOS, Android), desktop applications, and large software.
+
+9. Compilation Process
+
+Source Code → Compiler → Machine Code → Executable File → Program Runs.
+
+10. Key Points
+
+Interpreted languages are flexible and easy to learn. Compiled languages are faster and used for complex software. JavaScript and Python are interpreted languages, while C, C++, C#, and Java are compiled languages.
+
+2.Query and Assembly Programming Languages (Short Notes)
+1. Levels of Programming Languages
+High-Level Languages: Use English-like syntax, easier to write, understand, and debug.
+Examples: SQL, Python, PASCAL.
+Low-Level Languages: Use symbols close to machine code (0s and 1s).
+Example: Assembly languages (ARM, MIPS, x86).
+2. Query Language
+A query is a request for information from a database.
+Query language is used to communicate with databases.
+The most common query language is SQL (Structured Query Language).
+Used for:
+Requesting data.
+Creating, reading, updating, and deleting data (CRUD operations).
+SQL databases use structured tables with rows and columns.
+Select queries → Retrieve data from databases.
+Action queries → Modify data (Create, Insert, Update).
+3. SQL and NoSQL Databases
+SQL Database:
+Relational database.
+Uses predefined schemas.
+Stores structured data.
+NoSQL Database:
+Non-relational database.
+Uses dynamic schemas.
+Stores unstructured data.
+4. Assembly Language
+Assembly language is a low-level programming language.
+Uses symbols to represent machine code instructions.
+Closely connected with processor architecture.
+Each CPU type usually has its own assembly language.
+Translated into machine code using an assembler.
+5. Assembly Language Structure
+Instruction (Mnemonic): Tells the processor what operation to perform.
+Operands (Parameters): Tell where to find the data.
+Comments: Optional notes for understanding code.
+6. Assembly vs High-Level Language
+Assembly:
+One statement = one machine code instruction.
+Uses assembler for translation.
+Faster but harder to write.
+High-Level Languages:
+One statement may create multiple machine instructions.
+Easier for developers.
+
+3.Understanding Code Organization Methods (Short Notes)
+1. Importance of Code Organization
+Code organization helps in reading, maintaining, and configuring code.
+Good planning improves code quality, reliability, and reduces bugs.
+It provides a consistent and logical structure for programming.
+2. Code Organization Methods
+
+There are two main methods:
+
+Flowcharts
+Pseudocode
+3. Flowchart
+A flowchart is a graphical representation of an algorithm.
+It shows steps using symbols, shapes, and arrows.
+Used for designing and documenting programs.
+
+Common Flowchart Symbols:
+
+Start/End: Capsule shape
+Process: Rectangle
+Decision: Diamond
+Data Input/Output: Parallelogram
+Connector: Arrow
+
+Benefits:
+
+Easy to understand and communicate logic.
+Good for small problems and concepts.
+Helps analyze problem-solving methods.
+
+Flowchart Tools:
+
+Microsoft Visio
+Lucidchart
+Draw.io
+DrawAnywhere
+4. Pseudocode
+Pseudocode is a simple description of an algorithm without programming syntax.
+It explains what each line of a program should do.
+Acts as a bridge between human logic and actual code.
+
+Benefits:
+
+Focuses on logic instead of programming syntax.
+Easy for programmers and non-programmers to understand.
+Can be converted into any programming language.
+Easy to modify and review.
+Helps different development teams communicate.
+5. Flowchart vs Pseudocode
+Flowchart: Visual method using shapes and arrows; better for small problems.
+Pseudocode: Written method using simple instructions; better for large projects.
+
+3.Branching and Looping Programming Logic (Short Notes)
+1. Programming Logic
+Two major types of programming logic:
+Branching
+Looping
+Both use Boolean expressions and variables.
+2. Boolean Expression
+A Boolean expression has only two values:
+True
+False
+Used by computers to make decisions.
+3. Variable
+A variable stores a value.
+Its value can change during program execution.
+Passed into functions or subroutines.
+4. Branching Logic
+Branching allows a program to choose different paths based on conditions.
+Uses Boolean expressions to decide which code to execute.
+
+Common Branching Statements:
+
+if → Executes code if the condition is true.
+if-then-else → Executes one block if true, another if false.
+Switch → Selects code based on a variable's value.
+GoTo → Jumps directly to another line of code.
+5. Looping Logic
+A loop repeats a set of instructions until a condition is met.
+Used to perform repetitive tasks.
+
+Types of Loops:
+
+While Loop → Checks the condition before executing the loop body.
+For Loop → Repeats using a counter until the condition becomes false.
+Do-While Loop → Executes the loop body first, then checks the condition.
+
+4.Introduction to Programming Concepts Part 1
+1. Identifier
+An identifier is a custom name used to reference program components.
+Examples: Variables, constants, methods, classes, interfaces.
+2. Constant
+A constant is a value that does not change during program execution.
+Also called a named constant.
+Examples: Pi (π), tax rate, cost price.
+
+Benefits:
+
+Improves code readability.
+Value needs to be changed only once if updated.
+3. Variable
+A variable is a value that can change during program execution.
+Stores data such as text, numbers, or other data types.
+Examples: User name, age, game score.
+
+Benefits:
+
+Avoids hard-coded values.
+Makes programs flexible and reusable.
+4. Containers
+Containers store multiple values together.
+More efficient than creating many separate variables.
+Two common types:
+Array
+Vector
+5. Array
+Stores a fixed number of elements.
+All elements are of the same data type.
+Elements are stored in sequence starting from index 0.
+Size is defined when the array is created.
+6. Vector
+A dynamic container that automatically grows or shrinks.
+Also called a dynamic array.
+No fixed size.
+Uses more memory than an array.
+Slightly slower than arrays.
+
+5.Introduction to Programming Concepts – Part 2 
+1. Function
+A function is a reusable block of code that performs one specific task.
+It helps divide large programs into smaller, manageable parts.
+Also called subroutine, procedure, method, or module in some languages.
+2. Types of Functions
+Standard Library Functions: Built-in functions provided by the programming language.
+Example: print()
+User-Defined Functions: Functions created by the programmer for specific tasks.
+3. Function Process
+Define (Create): Write the function with a unique name and code.
+Call (Invoke): Execute the function.
+Some languages (like C and C++) also require function declaration.
+4. Object-Oriented Programming (OOP)
+OOP is a programming method that focuses on objects instead of functions.
+Objects contain:
+Properties (Attributes): Data
+Methods: Actions or functions
+5. Software Object
+A software object represents a real-world object.
+It has:
+States (Properties/Attributes)
+Behaviors (Methods)
+Examples:
+User account
+Database table
+Windows service
+System folder
+6. Properties and Methods
+Properties (Fields/Variables): Store object data.
+Methods (Functions): Perform actions using the object's data.

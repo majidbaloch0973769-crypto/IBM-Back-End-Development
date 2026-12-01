@@ -1,0 +1,251 @@
+1.What Does a Software Engineer Do?
+This course item explains the role and responsibilities of a software engineer, the types of software they develop, and the technologies they use.
+
+Types of Software and Technologies
+
+Software engineers develop various software including desktop, web, mobile apps, games, operating systems, and network controllers.
+They use programming languages, development environments, frameworks, libraries, databases, and servers to build software.
+Categories of Software Engineers
+
+Back-end engineers (system developers) build computer systems and networks that support front-end applications.
+Front-end engineers (application developers) create user-facing software like mobile apps and websites.
+Work Settings and Team Roles
+
+Software engineers work on off-the-shelf, bespoke, or internal software.
+Within teams, they may focus on data integration, business logic, or user interfaces.
+Day-to-Day Tasks and Career Progression
+
+Tasks include designing software, coding, testing, optimizing, maintaining, documenting, and presenting software.
+Junior engineers start with coding and testing, while senior engineers take on broader responsibilities including planning and design.
+
+2.A Day in the Life of a Software Engineer
+Here is a concise summary of Shelly's day:
+
+Shelly begins her morning by checking messages, her calendar, and the status of yesterday's code merge request, which received positive feedback and suggestions from her mentor, Jonathan.
+
+During the daily standup meeting, the team discusses their progress, and Jonathan provides additional advice on optimizing Shelly's code.
+
+After the meeting, she uses Jonathan's feedback to re-engineer methods for faster execution, tests the performance improvement, submits a new merge request, and asks Jonathan for a review.
+
+In an afternoon meeting, the marketing department requests a campaign monitoring feature, and senior engineer Marie suggests reusing an existing React-based front-end dashboard.
+
+Shelly is assigned to build a Minimum Viable Product (MVP) for marketing, giving her an opportunity to learn React on the job.
+
+Upon returning to her desk, she finds Jonathan has approved her previous code merge request.
+
+She quickly fixes a bug from the previous week, runs a successful test case, and submits the fix.
+
+She spends the rest of the afternoon researching React documentation, videos, and blogs, and contacts Marie for access to the existing dashboard solution to plan her project.
+
+On her bicycle ride home, she excitedly brainstorms ideas and functionality for the new dashboard.
+
+3.Skills Required for Software Engineering
+Hard Skills (Technical Skills): These are the practical, technical abilities you learn through school, university degrees, or online courses. They are measurable and focused on building, designing, and testing software.   Example: Writing code in Python or C++, configuring a Linux environment, or setting up a database are all hard skills.   Soft Skills (Personal & Interpersonal Traits): These are your personality traits and people skills. They are harder to measure or certify with a paper diploma, but they help you work smoothly with others across any job or industry.   Example: Collaborating with your university project team members, managing your time well to meet deadlines, or welcoming constructive feedback from a mentor instead of getting upset are all soft skills.   A successful software engineer needs a strong mix of both technical knowledge and great interpersonal abilities.   
+
+4.Insiders' Viewpoint: Advice to Future Software Engineers
+Practice Constantly and Build Projects: You should practice all the time, learn new skills continuously, and use free online resources to build your own projects—even if someone has already built them before.   Example: Building a web-based educational portal or a simple practice app using the tools you just learned.Find a Domain That Interests You: Choose a specific business domain or area that you enjoy tackling, as this helps narrow down what you study and the types of jobs you apply for.   Example: Focusing heavily on artificial intelligence and machine learning because you are passionate about applying those methods to solve problems.   Do Not Fear Failure or Career Changes: Tech offers plenty of opportunities and movement, so if a job does not work out, you can move elsewhere without giving up.   Plan Your Skills and Utilize Free Resources: Figure out the exact role you want, list its required skills, and start learning them using free or low-cost online resources.   Watch Out for Tech Buzzwords: Be inquisitive and ask clarifying questions because many companies use trendy buzzwords just to attract candidates without substance.   Prepare for the Job Hunt Early: Do not neglect the job search process or wait until you finish studying; instead, handle your job hunt preparation in parallel with the end of your learning journey to avoid frustration.   
+
+5.Insiders' Viewpoint: Women in Software Engineering
+Know That You Belong: In the beginning, it can feel lonely if you are one of the few women on a team, but you deserve to be there just like anyone else who started knowing very little and figured it out over time.
+
+Focus on Your Main Job: Your primary role as a developer is writing code. Avoid getting bogged down doing all the extra organizational or diversity work unless it is officially part of your job description and compensation.
+
+Evaluate Company Culture: Ask hiring managers directly about their diversity plans and support programs for women, and never feel forced to stay in an unhealthy work environment.
+
+Use Specialized Resources: Because women are underrepresented in tech, take advantage of the many free or low-cost training programs and communities tailored specifically to help women advance in computing.
+
+Example: If a company expects you to organize all team-building events or handle extra administrative tasks outside of coding simply because you are the only woman on the project, speak up, set boundaries, and ensure your core focus remains on software development.
+
+6.Job Outlook for Software Engineers
+High and Continuous Demand:
+
+Almost all industries require software and websites to function, compete, and grow.
+
+The growth of the Internet of Things (IoT) and frequent updates by competing software vendors drive continuous demand for new features and capabilities.
+
+A rise in computer security threats and cybercrime has also led to a significant increase in the need for specialized security software.
+
+Promising Growth Statistics:
+
+According to the US Bureau of Labor Statistics (BLS), a higher-than-average job growth rate of 22% was projected for software developers, analysts, and testers from 2020 to 2030, averaging nearly 200,000 openings each year in the United States alone.
+
+Changing Hiring Trends & Qualifications:
+
+While many engineers hold traditional degrees in computer science or software engineering, major tech employers like IBM, Google, and Tesla increasingly hire non-graduates who can successfully demonstrate the required technical skills.
+
+Compensation & Benefits:
+
+Salaries vary based on experience, with U.S. positions typically ranging from $90,000 for junior roles to $120,000+ for experienced positions, averaging around $110,000 per year.
+
+Additional perks often include bonuses, medical insurance, gym memberships, profit shares, and retirement plans.
+
+Work Environment and Expectations:
+
+Flexibility: Dress codes are usually casual (unless client-facing), work hours offer flexibility around core hours, and remote work options are widely supported.
+
+Workload: Working hours can increase drastically without extra pay as product release deadlines approach.
+
+Continuous Learning: Employers actively encourage and invest in keeping technical and soft skills up to date.
+
+Diverse Employment Options:
+
+Traditional Employment: Full-time, part-time, or internship roles within tech giants (FAANG), startups, medium-sized software firms, and non-tech industries (like banks and retailers).
+
+Contracting & Freelancing: A massive independent contracting market exists for project-based consultancy or short-term freelance execution.
+
+Volunteering: Contributing to open-source projects for experience, community impact, and technical eminence.
+
+7.Career Paths in Software Engineering
+Career Paths in Software Engineering: Summary & Highlights
+Two Main Career Directions: As you gain experience and skills, your career path typically branches into one of two directions: Technical (staying close to code, architecture, and hands-on technology) or Management (leading teams, managing projects, and setting strategy).
+
+Progression on the Technical Path:
+
+Junior / Associate Software Engineer: Entry-level role focused on developing small chunks of software with guidance from a mentor or team lead.
+
+Software Engineer: More independent; breaks down larger tasks, learns new programming languages, and understands the software development lifecycle.
+
+Senior Software Engineer: Involved across the entire project and codebase; conducts code reviews and solves complex problems efficiently.
+
+Staff Software Engineer: Focuses on developing, maintaining, and extending software to ensure it meets user expectations and resource efficiency.
+
+Principal Engineer / Technical Architect: Responsible for software architecture, solution design, setting team processes, and providing technical direction.
+
+Progression on the Managerial Path:
+
+Technical Lead: Manages a team of developers and engineers through the entire development lifecycle and reports to stakeholders.
+
+Engineering Manager: Supports the team, oversees delivery, and encourages individual career progression.
+
+Director of Engineering: A strategic and technical role determining project priorities, handling hiring needs, defining long-term goals, and overseeing execution.
+
+Chief Technology Officer (CTO): The top technology leader overseeing all research and development, systems infrastructure, and strategic product decisions to maintain a competitive advantage.
+
+Alternative Career Transitions:
+The foundational skills learned in software engineering serve as a strong stepping stone for shifting into other technical roles, such as:
+
+Technical Sales or Customer Support (if you enjoy client interaction)
+
+Data Engineer or Data Scientist / Database Administrator (if you prefer working with data and numbers)
+
+Software Tester / QA (if you enjoy finding and fixing bugs)
+
+8.Software Engineering Job Titles
+
+Front-End Engineer (UI / Web Developer):
+
+Duties: Focuses on the visual design, layout, and overall user interface (UI) and user experience (UX) of websites or applications. Ensures the solution runs smoothly across different browsers, devices, and operating systems.
+
+Key Skills: Web development languages, UX/UI frameworks.
+
+Back-End Engineer:
+
+Duties: Focuses on the core business logic, application performance, and scalability. Manages database access, logging, caching, and APIs.
+
+Key Skills: Programming languages, application frameworks, web/app servers, load balancers, databases, containerization/deployment tools.
+
+Full-Stack Engineer:
+
+Duties: Works across the entire software solution, combining both front-end user interface creation and back-end functionality.
+
+Key Skills: Web development languages, programming languages, front-end/back-end frameworks, databases, APIs, deployment tools.
+
+DevOps Engineer:
+
+Duties: Combines software development and IT operations using agile methodologies to streamline product development, continuous delivery, and maintenance.
+
+Key Skills: Source code management tools, programming languages/frameworks, scripting, deployment, containerization, and monitoring tools.
+
+Software Quality Assurance (QA) / Test Engineer:
+
+Duties: Validates software quality by writing and running automated tests, reviewing applications, and using bug-tracking software to log and report errors to developers.
+
+Key Skills: Programming languages, shell scripting, bug tracking tools, testing automation tools.
+
+Software Integration Engineer:
+
+Duties: Writes code to integrate software into physical hardware (smart devices, IoT products, home security systems, consumer electronics).
+
+Key Skills: Programming languages, proprietary technologies, frameworks, and specific hardware toolkits.
+
+Software Security Engineer (Ethical Hacker / White Hat):
+
+Duties: Hunts for security flaws and vulnerabilities by testing and exploiting software weaknesses before products ship.
+
+Key Skills: Programming languages, reverse engineering, shell scripting, vulnerability/penetration testing tools, network security, and encryption tools.
+
+Mobile App Developer:
+
+Duties: Designs and builds applications specifically for mobile devices (smartphones, tablets) across platforms like Android or iOS, handling both front-end interfaces and device-specific back-end interactions.
+
+Key Skills: Mobile operating systems, web/general programming languages, web services.
+
+Games Developer / Engineer:
+
+Duties: Writes gaming software for PCs, consoles, mobiles, or web browsers, collaborating closely with graphic artists, sound technicians, and game designers.
+Key Skills: Game engines, graphics programming, physics math, and cross-platform development frameworks.
+
+
+9.Insiders' Viewpoint: Career Paths
+Non-Traditional Backgrounds are Common:
+
+Software engineers come from diverse educational and professional paths—such as social work, applied mathematics, fine arts, and teaching.
+
+Successful engineers do not always need a traditional four-year computer science degree; many transition through intensive coding bootcamps, community college courses, self-teaching, or graduate programs.
+
+Project-Driven Learning & Continuous Education:
+
+Experts emphasize that the best way to learn new tools or frameworks is by building real projects that require them.
+
+Continuous skill maintenance is achieved through a variety of resources, including tech newsletters (like TLDR), community discussions (such as Reddit threads), official documentation, and employer-provided learning platforms (like Udemy Business or dedicated personal development time).
+
+Debugging is as Important as Coding:
+
+Knowing how to troubleshoot and inspect the flow of execution—using debuggers, print statements, and deep analysis—is valued as a core skill that holds equal weight to writing original code.
+
+Leveraging Peers and Networks:
+
+Staying up to date with rapidly evolving technologies is easier when collaborating with knowledgeable coworkers, participating in professional communities, and following industry experts on platforms like X (Twitter).
+
+10.Code of Ethics
+Software Engineering Code of Ethics: Summary & Highlights
+Origin & Purpose:
+
+Developed jointly by the IEEE-CS and the ACM to establish goals and standards for software engineers.
+
+Dedicated to serving the public interest and holding professionals accountable to maintain a respected, beneficial profession.
+
+Applies to anyone related to the field, including engineers, managers, students, instructors, and policymakers.
+
+The Eight Core Principles:
+
+1. Public: Engineers must act primarily to affect the public good, taking responsibility for safety, fairness, accessibility, and integrity.
+
+2. Client or Employer: Engineers must act honestly in the best interests of clients and employers, avoid unethical actions like plagiarism, seek proper consent, and honor confidentiality.
+
+3. Product: Engineers must strive for high product quality while keeping appropriate costs and timelines in mind.
+
+4. Judgment: Engineers must maintain integrity, independence, objectivity, and honesty in their professional work while avoiding conflicts of interest and inappropriate financial activities (like bribery or double billing).
+
+5. Management: Managers and leaders must minimize risks, implement security procedures, set realistic staff expectations, provide just compensation, and procure intellectual property rights.
+
+6. Profession: Engineers must protect the reputation of the profession with integrity, avoid elevating themselves at others' expense, and speak up about code violations.
+
+7. Colleagues: Engineers must treat peers with respect and fairness, encourage code compliance, and never take credit for another person's work.
+
+8. Self: Engineers must commit to lifelong learning, ongoing professional development, and conducting themselves professionally.
+
+Practical Application:
+
+The Code of Ethics acts as a supplemental guide and does not replace common sense or conscientious, individual decision-making.
+
+
+                                  9.Final Project Submission and Evaluation
+
+Here you are! You have completed all tasks in the final project.
+
+You will use an AI-powered evaluation tool  (called "Mark") from IBM Skills Network to submit your responses for the Final Project and be automatically scored and receive feedback.
+
+DISCLAIMER: "Mark", the AI scoring tool, is still experimental and may not score your responses entirely accurately. 
+
+To start the submission, click on the "Launch App" button below. Upon clicking the Launch button your name, email, and learner ID will be shared with IBM and used in strict accordance to IBM Skills Network privacy policy. 
